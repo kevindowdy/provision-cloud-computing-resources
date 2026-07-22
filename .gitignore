@@ -1,0 +1,11 @@
+# InteliJ IDE
+.idea
+
+# Terraform specific
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+*.pem
+crash.log
