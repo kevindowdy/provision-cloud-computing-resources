@@ -22,4 +22,6 @@ module "ec2_instance" {
     }
   }
 
+  iam_instance_profile = "ssm-instance-profile"
+
 }
